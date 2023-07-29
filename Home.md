@@ -1,7 +1,7 @@
 # BC-Responsive
 * Automatically sends msg when the user reaches a certain state (slapped, orgasm, etc).
 * When auto msg triggers, your input would be interrupted.
-  * Do not interrupt emote, whishper, '/' command or MBCHC's '@' action。
+  * Do not interrupt emote, whishper, '/' command and MBCHC's '@' action。
 ## Configuration
 After install this script , there will be a
 <img src="https://github.com/dDeepLb/BC-Responsive/assets/71733861/83fb14ab-79af-46b4-9490-ea8c85dc4097" height="32" width="32" >
