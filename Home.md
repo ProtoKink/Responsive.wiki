@@ -7,7 +7,7 @@ After install this script , there will be a
 <img src="https://github.com/dDeepLb/BC-Responsive/assets/71733861/83fb14ab-79af-46b4-9490-ea8c85dc4097" height="32" width="32" >
  button in the right-down corner of setting screen, click on that to enter `Responsive` settings.
 
-On settings page, you can check box, and two button labeled **Responses** and **Profiles**. 
+On settings page, you can see check box, that will turn on and off Responsive, and two button labeled **Responses** and **Profiles**. 
 
 On **Responses** settings you'll see some textbox that contains phrases.
 Every phrases should be quoted by `"`, and then separated by `,`.
