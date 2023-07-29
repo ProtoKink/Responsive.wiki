@@ -2,18 +2,14 @@
 * Automatically sends msg when the user reaches a certain state (slapped, orgasm, etc).
 * When auto msg triggers, your input would be interrupted.
   * Do not interrupt emote, whishper, '/' command or MBCHC's '@' action。
-## Install
-* #### TamperMonkey install : [link](https://github.com/dDeepLb/BC-Responsive/raw/main/loader.user.js).
-* #### Bookmarklet :
- ``` javascript
-javascript:(()=>{fetch('https://github.com/dDeepLb/BC-Responsive/raw/main/loader.user.js').then(r=>r.text()).then(r=>eval(r));})();
-```
 ## Configuration
 After install this script , there will be a
 <img src="https://github.com/dDeepLb/BC-Responsive/assets/71733861/83fb14ab-79af-46b4-9490-ea8c85dc4097" height="32" width="32" >
- button in the right-down corner of setting screen, click on that to enter `Responsive` setting.
+ button in the right-down corner of setting screen, click on that to enter `Responsive` settings.
 
-In setting page, you can see some textbox that contains phrases.
+On settings page, you can check box, and two button labeled **Responses** and **Profiles**. 
+
+On **Responses** settings you'll see some textbox that contains phrases.
 Every phrases should be quoted by `"`, and then separated by `,`.
 Every phrases in same textbox will be triggered with same possibilitiy.
 When empty phrases (`""`) is triggered, no messeage will be produced.
@@ -33,3 +29,4 @@ There are six phrases here (` `, ` `, `mh`, `♥oh♥`, `ah`, `...♥`), the fir
 5. **orgasm** : triggers at orgasms.
 6. **pain** : triggers when spanked/pinched/slapped/shocked.
 7. **tickle** : triggers when tickled.
+
