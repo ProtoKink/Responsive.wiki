@@ -3,7 +3,7 @@
 * When auto msg triggers, your input would be interrupted.
   * Do not interrupt emote, whishper, '/' command and MBCHC's '@' action。
 ## Configuration
-After install this script , there will be a
+After script installation, there will be a
 <img src="https://github.com/dDeepLb/BC-Responsive/assets/71733861/83fb14ab-79af-46b4-9490-ea8c85dc4097" height="32" width="32" >
  button in the right-down corner of setting screen, click on that to enter `Responsive` settings.
 
@@ -29,4 +29,5 @@ There are six phrases here (` `, ` `, `mh`, `♥oh♥`, `ah`, `...♥`), the fir
 5. **orgasm** : triggers at orgasms.
 6. **pain** : triggers when spanked/pinched/slapped/shocked.
 7. **tickle** : triggers when tickled.
+8. **boop** : triggers when booped.
 
