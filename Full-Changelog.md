@@ -1,7 +1,7 @@
 <p style='background-color:#202020; border: 2px solid #440171 !important; padding-left: 5px'>
 <b>0.4.6</b><br>
-* Added new version notification<br>
-* Added commands<br>
+Added new version notification<br>
+Added commands<br>
 <b>0.4.5</b><br>
 Fixed Shark Boop as Pain and Head Pet as Boop<br>
 Added single reset buttons to Responses Menu<br>
