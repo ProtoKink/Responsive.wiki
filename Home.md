@@ -5,29 +5,10 @@
 ## Configuration
 After script installation, there will be a
 <img src="https://github.com/dDeepLb/BC-Responsive/assets/71733861/83fb14ab-79af-46b4-9490-ea8c85dc4097" height="32" width="32" >
- button in the right-down corner of setting screen, click on that to enter `Responsive` settings.
+ button in the right-down corner of preferences menu, click on that to enter `Responsive` settings.
 
-On settings page, you can see check box, that will turn on and off Responsive, and two button labeled **Responses** and **Profiles**. 
-
-On **Responses** settings you'll see some textbox that contains phrases.
-Every phrases should be quoted by `"`, and then separated by `,`.
-Every phrases in same textbox will be triggered with same possibilitiy.
-When empty phrases (`""`) is triggered, no messeage will be produced.
-
-For example, the following is default low setting.
-
-```
-"", "", "mh", "♥oh♥", "ah", "...♥"
-```
-
-There are six phrases here (` `, ` `, `mh`, `♥oh♥`, `ah`, `...♥`), the first two is empty phrases.
-
-1. **low** : triggers when being masturbated. Also triggers when **pain**/**tickle** triggers if you like the interaction (in arousal setting).
-2. **light** : triggers when being masturbated. Also triggers when **pain**/**tickle** triggers if you like the interaction (in arousal setting).
-3. **medium** : triggers when being masturbated. Also triggers when **pain**/**tickle** triggers if you like the interaction (in arousal setting).
-4. **hot** : triggers when being masturbated. Also triggers when **pain**/**tickle** triggers if you like the interaction (in arousal setting).
-5. **orgasm** : triggers at orgasms.
-6. **pain** : triggers when spanked/pinched/slapped/shocked.
-7. **tickle** : triggers when tickled.
-8. **boop** : triggers when booped.
-
+On settings page, you can see check box, that will turn on and off Responsive, and buttons labeled 
+### [**Responses**](https://github.com/dDeepLb/BC-Responsive/wiki/Responses-Menu)
+### [**Profiles**](https://github.com/dDeepLb/BC-Responsive/wiki/Profiles-Menu)
+### [**Settings**](https://github.com/dDeepLb/BC-Responsive/wiki/Settings-Menu) 
+Each button will open the corresponding Menu.<br>
