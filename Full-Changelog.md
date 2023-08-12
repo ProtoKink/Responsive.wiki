@@ -2,6 +2,7 @@
 Added new version notification<br>
 Added commands<br>
 Added Settings Menu<br>
+Added text notifying about profile state<br>
 <b>0.4.5</b><br>
 Fixed Shark Boop call Pain and Head Pat - Boop<br>
 Added single reset buttons to Responses Menu<br>
