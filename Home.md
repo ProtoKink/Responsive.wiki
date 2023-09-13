@@ -13,7 +13,7 @@ After script installation, there will be a
  button in the right-down corner of preferences menu, click on that to enter `Responsive` settings.
 
 On settings page, you can see check box, that will turn on and off Responsive, and buttons labeled 
+### [**Settings**](https://github.com/dDeepLb/BC-Responsive/wiki/Settings-Menu) 
 ### [**Responses**](https://github.com/dDeepLb/BC-Responsive/wiki/Responses-Menu)
 ### [**Profiles**](https://github.com/dDeepLb/BC-Responsive/wiki/Profiles-Menu)
-### [**Settings**](https://github.com/dDeepLb/BC-Responsive/wiki/Settings-Menu) 
 Each button will open the corresponding Menu.<br>
