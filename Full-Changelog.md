@@ -1,3 +1,8 @@
+<h3>0.4.9</h3>
+    • Fixed Hair Bite trigger Pain Message
+    <br>• Fixed responses to respond when it's are empty
+    <br>• Fixed responses to behave strangely with single reset button
+    <br>• Added responses templates<br>
 <h3>0.4.8</h3>
     • Fixed Character Talk not being disableable
     <br>• Moved settings a bit<br>
