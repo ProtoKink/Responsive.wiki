@@ -5,8 +5,6 @@
 # BC-Character Talk (BC-CT)
 * Included in Responsive
 * This addon will allow you to make your character to actually talk
-### Disclaimer
-Do know that it has an impact on message processing, since it causes a bunch of fast traffic to do the mouth changes
 ## Configuration
 After script installation, there will be a
 <img src="https://github.com/dDeepLb/BC-Responsive/assets/71733861/83fb14ab-79af-46b4-9490-ea8c85dc4097" height="32" width="32" >
