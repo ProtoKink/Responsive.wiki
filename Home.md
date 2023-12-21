@@ -19,10 +19,18 @@
 
 # Installation
 
+## FUSAM (Recommended)
 
-# BC-Character Talk (BC-CT)
-* Included in Responsive
-* This addon will allow you to make your character to actually talk
+https://sidiousious.gitlab.io/bc-addon-loader
+## Tampermonkey
+
+https://github.com/dDeepLb/BC-Responsive/raw/main/loader.user.js
+
+## Bookmark
+
+```javascript
+javascript:(()=>{fetch('https://ddeeplb.github.io/BC-Responsive/main.js').then(r=>r.text()).then(r=>eval(r));})();
+```
 
 # Configuration
 
