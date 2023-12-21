@@ -1,11 +1,31 @@
-# BC-Responsive
-* Automatically sends msg when the user reaches a certain state (slapped, orgasm, etc).
-* When auto msg triggers, your input would be interrupted.
-  * Do not interrupt emote, whishper, '/' command and MBCHC's '@' action。
+# Introduction
+
+* Introducing the _**Responsive**_, a powerful addition to your gaming experience.<br>
+  This mod seamlessly integrates into your gameplay, offering the ability to<br>
+  **automatically send custom messages** when your character reaches specific states,<br>
+  such as being slapped or achieving an orgasm, among others.
+
+* _**Responsive**_ offers communication by triggering pre-set messages at crucial<br>
+  moments, sending your messages along with custom responses<br>
+  without interrupting essential actions like emoting with '*', OOC with '(' or using<br>
+  [MBCHC]()'s '@' actions, whispering or executing commands<br>
+  with '/', [BCX]()'s '.' or '!'. Your input remains uninterrupted<br>
+  during usage of these, ensuring a fluid and immersive gameplay experience.
+
+* Furthermore, _**Responsive**_ goes beyond mere automation by enabling<br>
+  game characters to genuinely speak within the game environment. It brings<br>
+  a new level of immersion, allowing characters to move their mouths when talking.<br>
+  **Recommendation**: _It looks better with "Full Lips"_
+
+# Installation
+
+
 # BC-Character Talk (BC-CT)
 * Included in Responsive
 * This addon will allow you to make your character to actually talk
-## Configuration
+
+# Configuration
+
 After script installation, there will be a
 <img src="https://github.com/dDeepLb/BC-Responsive/assets/71733861/83fb14ab-79af-46b4-9490-ea8c85dc4097" height="32" width="32" >
  button in the right-down corner of preferences menu, click on that to enter `Responsive` settings.
