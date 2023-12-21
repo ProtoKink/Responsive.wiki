@@ -1,4 +1,5 @@
-On **Responses** Menu you'll see some textbox that contains phrases.<br>
+# Responses
+On **Responses** Menu you'll your character with group outlines.<br>
 Every phrases should be quoted by `"`, and then separated by `,`.<br>
 Every phrases in same textbox will be triggered with same possibilitiy.<br>
 When empty phrases (`""`) is triggered, no messeage will be produced.<br>
