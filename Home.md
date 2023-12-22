@@ -8,8 +8,8 @@
 * _**Responsive**_ offers communication by triggering pre-set messages at crucial<br>
   moments, sending your messages along with custom responses<br>
   without interrupting essential actions like emoting with '*', OOC with '(' or using<br>
-  [MBCHC]()'s '@' actions, whispering or executing commands<br>
-  with '/', [BCX]()'s '.' or '!'. Your input remains uninterrupted<br>
+  [MBCHC](https://code.fleshless.org/mute/MBCHC/wiki/unstable)'s '@' actions, whispering or executing commands<br>
+  with '/', [BCX](https://github.com/Jomshir98/bondage-club-extended?tab=readme-ov-file)'s '.' or '!'. Your input remains uninterrupted<br>
   during usage of these, ensuring a fluid and immersive gameplay experience.
 
 * Furthermore, _**Responsive**_ goes beyond mere automation by enabling<br>
@@ -38,8 +38,13 @@ After script installation, there will be a
 <img src="https://github.com/dDeepLb/BC-Responsive/assets/71733861/83fb14ab-79af-46b4-9490-ea8c85dc4097" height="32" width="32" >
  button in the right-down corner of preferences menu, click on that to enter `Responsive` settings.
 
-On settings page, you can see check box, that will turn on and off Responsive, and buttons labeled 
-### [**Settings**](https://github.com/dDeepLb/BC-Responsive/wiki/Settings-Menu) 
-### [**Responses**](https://github.com/dDeepLb/BC-Responsive/wiki/Responses-Menu)
-### [**Profiles**](https://github.com/dDeepLb/BC-Responsive/wiki/Profiles-Menu)
-Each button will open the corresponding Menu.<br>
+On settings page, you can see your character and a couple of buttons labeled 
+
+| Button | What it does |
+| ------ | ------------ |
+| [**Settings**](https://github.com/dDeepLb/BC-Responsive/wiki/Settings-Menu) | Opens menu where you can configure all main features |
+| [**Responses**](https://github.com/dDeepLb/BC-Responsive/wiki/Responses-Menu)| Opens menu where you can set custom responses for actions |
+| [**Profiles**](https://github.com/dDeepLb/BC-Responsive/wiki/Profiles-Menu)| Opens menu where you can save, load and delete your profiles |
+| [**Reset**](https://github.com/dDeepLb/BC-Responsive/wiki/Reset-Menu)| Opens menu where you can reset your data in couple of ways |
+| [**Wiki**](https://github.com/dDeepLb/BC-Responsive/wiki/)| Opens wiki on GitHub^^
+| **Support Me❤** | Opens page where you can choose platforms to support me |
