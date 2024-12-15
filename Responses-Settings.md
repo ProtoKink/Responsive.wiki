@@ -40,12 +40,14 @@ There are six phrases here (` `, ` `, `mh`, `♥oh♥`, `ah`, `...♥`), the fir
 
 ### Example
 1. Let's imagine we have female player (target) "Mimina" and other male player (source) "Esto".
-2. Mimina has Pain Response setting like this:
+2. Mimina has response setting on butt zone, spank activity like this:
 ```
 "**%TARGET% jumps and starts caressing %TARGET_POSSESIVE% ass as %SOURCE% spanks %TARGET_INTENSIVE%"
 ```
-3.  Esto does some painful impact on Mimina, the above message changes to:
+3.  Esto spanks Mimina's butt, the above message changes to:
 ```
 "**Mimina jumps and starts caressing her ass as Esto spanks her"
 ```
 4.  Message is sent to chat as plain emote
+
+Also you're able to send action instead of emote. To do that use "@" instead of "*".
