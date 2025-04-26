@@ -47,4 +47,3 @@ On settings page, you can see your character and a couple of buttons labeled
 | [**Profiles**](https://github.com/dDeepLb/BC-Responsive/wiki/Profiles-Menu)| Opens menu where you can save, load and delete your profiles |
 | [**Reset**](https://github.com/dDeepLb/BC-Responsive/wiki/Reset-Menu)| Opens menu where you can reset your data in couple of ways |
 | [**Wiki**](https://github.com/dDeepLb/BC-Responsive/wiki/)| Opens wiki on GitHub^^
-| **Support Me❤** | Opens page where you can choose platforms to support me |
